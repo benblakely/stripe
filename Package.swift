@@ -1,17 +1,17 @@
-// swift-tools-version:5.2
+// swift-tools-version:5.5
 import PackageDescription
 
 let package = Package(
     name: "stripe",
     platforms: [
-        .macOS(.v10_15)
+        .macOS(.v12),
     ],
     products: [
         .library(name: "Stripe", targets: ["Stripe"])
     ],
     dependencies: [
         .package(url: "https://github.com/vapor/vapor.git", from: "4.0.0"),
-        .package(url: "https://github.com/vapor-community/stripe-kit.git", from: "17.0.0"),
+        .package(url: "https://github.com/benblakely/stripe-kit.git", branch: "dependency-update"),
     ],
     targets: [
         .target(name: "Stripe", dependencies: [
